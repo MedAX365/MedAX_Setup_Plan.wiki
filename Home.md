@@ -18,3 +18,13 @@ Customer Accounts
 Inventory - Muhasebe Bağlantıları(Inv. Posting) - Inventory Journals - Item Groups / Item Models
 
 
+18.11.2022 
+
+General Ledger Setup için account structure oluşturmamız gerekiyor. Account structure için hangi main accountlara hangi financial dimensions kullanılması gerekiyorsa onların tespit edilmesi gerekiyor
+
+Tespit edilen boyutlar Financial Dimensions kısmında yaratılacak ve sonra main accountlara segment olarak eklenecek. 
+
+
+
+
+
