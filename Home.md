@@ -7,7 +7,7 @@ Ledger
 1. Fiscal Calendar
 2. Account Currency - Reporting Currency
 3. Account Currency Exchange Rate Type
-4. Account Structure --> Yeni bir structure oluşturuyoruz - MedAX-AS , Segment ekliyoruz - Dimension ayarları yapılacak
+4. Account Structure --> Yeni bir structure oluşturuyoruz - MedAX-AS , Segment(Financial Dimensions) ekliyoruz - Dimension ayarları yapılacak
 
 Ledger Journal Type
 
@@ -23,6 +23,8 @@ Inventory - Muhasebe Bağlantıları(Inv. Posting) - Inventory Journals - Item G
 General Ledger Setup için account structure oluşturmamız gerekiyor. Account structure için hangi main accountlara hangi financial dimensions kullanılması gerekiyorsa onların tespit edilmesi gerekiyor
 
 Tespit edilen boyutlar Financial Dimensions kısmında yaratılacak ve sonra main accountlara segment olarak eklenecek. 
+
+Account structure da yapıyı belirlerken ana hesap numaraları 100000..199999 gibi gösterilmektedir. Burada eklenen segment veya boyutun zorunlu olmaması durumunda "" bu işareti kullanıyoruz. Eğer zorunluysa bir şey belirtmeye gerek yok.  Segment veya boyutun her bir elemanı belirtilen ana hesaplar ile ilişkilendirilecekse * kullanıyoruz. Spesifik olarak mesela departman boyutunu düşünelim. Bu boyuta bağlı 10 dan 30 kadar departman olduğunu düşünelim. Bunlardan 23 ile 25 arası ilişkilendirilecek ise * 'ın yerine 23..25 olarak belirtiyoruz
 
 
 
