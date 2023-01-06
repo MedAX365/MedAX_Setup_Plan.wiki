@@ -24,7 +24,13 @@ General Ledger Setup için account structure oluşturmamız gerekiyor. Account s
 
 Tespit edilen boyutlar Financial Dimensions kısmında yaratılacak ve sonra main accountlara segment olarak eklenecek. 
 
+Dynamics 365'te finansal boyutlar kullanılmaktadır. Bu sayede yapılan işlemler ile ilgili raporların daha detaylı bilgi içermesi sağlanmaktadır. MedAX programında kullanılması gereken finansal boyutlar Companies kısmında belirtilmiştir. İlk defa MedAX programı için gereken ledger içerisinde account structure oluşturulmalıdır. Bunları oluştururken yapılacak herbir mali hareketin hangi ana hesapları ve hangi finansal boyutları kullanması gerektiğini bu account structure içerisinde setup ını yapıyoruz. Bu nedenle hangi ana hesaplarda hangi finansal boyutun olacağı müşteri-danışman tarafından tespit edilmesi gerekmektedir. Müşteri finansal raporlarında neleri incelemek istiyorsa account structure buna göre dizayn edilmelidir. 
+
 Account structure da yapıyı belirlerken ana hesap numaraları 100000..199999 gibi gösterilmektedir. Burada eklenen segment veya boyutun zorunlu olmaması durumunda "" bu işareti kullanıyoruz. Eğer zorunluysa bir şey belirtmeye gerek yok.  Segment veya boyutun her bir elemanı belirtilen ana hesaplar ile ilişkilendirilecekse * kullanıyoruz. Spesifik olarak mesela departman boyutunu düşünelim. Bu boyuta bağlı 10 dan 30 kadar departman olduğunu düşünelim. Bunlardan 23 ile 25 arası ilişkilendirilecek ise * 'ın yerine 23..25 olarak belirtiyoruz
+
+
+
+
 
 
 
